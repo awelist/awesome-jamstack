@@ -86,6 +86,7 @@ JAMstack (JavaScript, APIs, and Markup) is a modern web development architecture
 - [Commerce.js](https://commercejs.com/)
 - [Medusa](https://medusajs.com/)
 - [Stripe Checkout](https://stripe.com/docs/payments/checkout)
+- [Plandalf](https://plandalf.com/)
 
 ## Forms
 

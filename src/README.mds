@@ -1,41 +1,127 @@
-doc "Awesome Name" {
+doc "Awesome JAMstack" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of awesome tools, resources, services, and guides for building websites and apps with the JAMstack architecture.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | JAMstack (JavaScript, APIs, and Markup) is a modern web development architecture based on client-side JavaScript, reusable APIs, and prebuilt Markup. This list brings together everything you need to build fast, scalable, and secure websites.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Core Concepts" {
+    | - [What is JAMstack?](https://jamstack.org/)
+    | - [The Modern Architecture](https://jamstack.org/architecture/)
+    | - [JAMstack SEO](https://snipcart.com/blog/jamstack-seo) – SEO tips for JAMstack sites.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Static Site Generators" {
+    | - [Next.js](https://nextjs.org/) – React-based hybrid static and server-rendered site framework.
+    | - [Gatsby](https://www.gatsbyjs.com/) – React-based SSG with plugin ecosystem.
+    | - [Hugo](https://gohugo.io/) – Fast, Go-powered static site generator.
+    | - [Eleventy](https://www.11ty.dev/) – Simpler static site generator with great flexibility.
+    | - [Jekyll](https://jekyllrb.com/) – Blog-aware SSG popularized by GitHub Pages.
+    | - [Nuxt](https://nuxt.com/) – Vue.js framework that supports static generation.
+  }
+
+  section "Headless CMS" {
+    | - [Contentful](https://www.contentful.com/)
+    | - [Sanity](https://www.sanity.io/)
+    | - [Strapi](https://strapi.io/)
+    | - [DatoCMS](https://www.datocms.com/)
+    | - [Ghost CMS](https://ghost.org/) – Can be used as headless.
+    | - [Decap CMS](https://decapcms.org/) – Git-based CMS for static sites.
+  }
+
+  section "Hosting & Deployment" {
+    | - [Netlify](https://www.netlify.com/)
+    | - [Vercel](https://vercel.com/)
+    | - [Cloudflare Pages](https://pages.cloudflare.com/)
+    | - [GitHub Pages](https://pages.github.com/)
+    | - [Render](https://render.com/)
+    | - [Firebase Hosting](https://firebase.google.com/products/hosting)
+  }
+
+  section "APIs & Backends" {
+    | - [GraphQL](https://graphql.org/)
+    | - [Hasura](https://hasura.io/) – GraphQL engine for databases.
+    | - [Supabase](https://supabase.com/) – Open-source Firebase alternative.
+    | - [Fauna](https://fauna.com/)
+    | - [Appwrite](https://appwrite.io/)
+    | - [Nhost](https://nhost.io/) – Open-source backend platform with Postgres, GraphQL, authentication, storage, and serverless functions.
+  }
+
+  section "Authentication" {
+    | - [Auth0](https://auth0.com/)
+    | - [Clerk](https://clerk.dev/)
+    | - [Firebase Auth](https://firebase.google.com/products/auth)
+    | - [Magic.link](https://magic.link/) – Passwordless auth.
+    | - [Supabase Auth](https://github.com/supabase/auth) - Open source authentication and user management service with JWT-based auth and integrations for modern web apps.
+  }
+
+  section "E-Commerce" {
+    | - [Snipcart](https://snipcart.com/)
+    | - [Shopify Headless](https://www.shopify.com/plus/solutions/headless-commerce)
+    | - [Commerce.js](https://commercejs.com/)
+    | - [Medusa](https://medusajs.com/)
+    | - [Stripe Checkout](https://stripe.com/docs/payments/checkout)
+  }
+
+  section "Forms" {
+    | - [Formspree](https://formspree.io/)
+    | - [Netlify Forms](https://docs.netlify.com/forms/setup/)
+    | - [Getform](https://getform.io/)
+    | - [Formcarry](https://formcarry.com/)
+    | - [FormSubmit](https://formsubmit.co/)
+  }
+
+  section "Search" {
+    | - [Algolia](https://www.algolia.com/)
+    | - [Lunr.js](https://lunrjs.com/) – Client-side search indexing.
+    | - [MeiliSearch](https://www.meilisearch.com/)
+  }
+
+  section "Tools & Utilities" {
+    | - [Jamstack.org Tools Directory](https://jamstack.org/tools/)
+    | - [ImageKit](https://imagekit.io/) – Image CDN and optimization.
+    | - [Cloudinary](https://cloudinary.com/)
+    | - [Plausible](https://plausible.io/) – Lightweight web analytics.
+    | - [PostHog](https://posthog.com/) – Product analytics.
+  }
+
+  section "Learning Resources" {
+    | - [Jamstack Explorers](https://explorers.netlify.com/) – Interactive learning platform.
+    | - [Jamstack Handbook](https://jamstackhandbook.com/) – eBook by Colby Fayock.
+    | - [Frontend Masters – Jamstack](https://frontendmasters.com/) – In-depth courses.
+    | - [JAMstack Tutorials on Egghead](https://egghead.io/q/jamstack)
+  }
+
+  section "Example Projects" {
+    | - [Jamstack Templates](https://jamstack.org/examples/)
+    | - [Netlify Starter Templates](https://templates.netlify.com/)
+    | - [Vercel Templates](https://vercel.com/templates)
+    | - [Jekyll Themes](https://jekyllthemes.io/)
+    | - [Eleventy Starter Projects](https://www.11ty.dev/docs/starter/)
+  }
+
+  section "Communities" {
+    | - [r/JAMstack](https://www.reddit.com/r/jamstack/)
+    | - [JAMstack Discord](https://jamstack.org/discord/)
+    | - [Jamstack Community on Dev.to](https://dev.to/t/jamstack)
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome Static Website Services](https://github.com/brandonhimpfen/awesome-static-website-services)
+    | - [Awesome Static Site Generators](https://github.com/brandonhimpfen/awesome-static-generators)
+    | - [Awesome Serverless](https://github.com/brandonhimpfen/awesome-serverless)
+    | - [Awesome Headless CMS](https://github.com/brandonhimpfen/awesome-headless-cms)
   }
 
   section "Contribute" {
@@ -45,17 +131,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
